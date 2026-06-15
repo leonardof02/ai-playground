@@ -24,7 +24,7 @@ while True:
     prompt = input("prompt:> ")
 
     print()
-
+    
     messages.append({"role": "user", "content": prompt})
 
     if prompt == "exit":
